@@ -1,9 +1,14 @@
+nav {
+  background-color: #739ee2; /* dark cool tone, you can change this */
+  padding: 10px 20px;        /* adds some space inside the navbar */
+}
+
 nav ul {
     list-style: none;
     margin: 0;
     padding: 0;
     display: flex;
-    gap: 20px;
+    gap: 200px;
 }
 
 nav ul li a {
